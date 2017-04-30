@@ -13,6 +13,6 @@ release modifier.
 Also, it's lightweight and depends only on basic X11 libs, conforming
 to the usage of lightweight WM.
 
-[Install]https://github.com/sagb/alttab/blob/master/INSTALL.md
+[Install](https://github.com/sagb/alttab/blob/master/INSTALL.md)
 
 [Signed releases](https://github.com/sagb/alttab/wiki/Releases)
